@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { useHistory } from 'react-router'
+import { useHistory } from 'react-router-dom'
 import { useSelector, useDispatch } from 'react-redux';
 import Loading from '../../common/Loading';
 import UserGate from '../../common/UserGate';
