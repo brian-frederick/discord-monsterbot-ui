@@ -1,6 +1,6 @@
 import React from 'react';
 import { DISCORD_CLIENT_ID } from '../config.json';
-import { Link } from 'react-router-dom/cjs/react-router-dom.min';
+import { Link } from 'react-router-dom';
 
 const Landing = ({history}) => {
 
